@@ -11,16 +11,20 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/perrydv/splinemixmeta/blob/main/DESCRIPTION)
+[`inst/CITATION`](https://github.com/perrydv/splinemixmeta/blob/main/inst/CITATION)
 
-de Valpine P, Beck M (2026). *splinemixmeta: Additive Mixed
-Meta-Analysis with Spline Meta-Regression*. R package version 1.0.1,
-<https://github.com/perrydv/splinemixmeta>.
+de Valpine P, Foley MM, Beck MW, Senn DB (2026). “Additive mixed
+meta-analysis with spline meta-regression for nonlinear ecological
+trends.” *Ecology*, **107**(11), e70543.
+[doi:10.1002/ecy.70543](https://doi.org/10.1002/ecy.70543).
 
-    @Manual{,
-      title = {splinemixmeta: Additive Mixed Meta-Analysis with Spline Meta-Regression},
-      author = {Perry {de Valpine} and Marcus Beck},
+    @Article{,
+      title = {Additive mixed meta-analysis with spline meta-regression for nonlinear ecological trends},
+      author = {Perry {de Valpine} and Melissa M. Foley and Marcus W. Beck and David B. Senn},
+      journal = {{E}cology},
       year = {2026},
-      note = {R package version 1.0.1},
-      url = {https://github.com/perrydv/splinemixmeta},
+      volume = {107},
+      number = {11},
+      pages = {e70543},
+      doi = {10.1002/ecy.70543},
     }
