@@ -1,0 +1,33 @@
+bibentry(
+  bibtype  = "Article",
+  title    = "Additive mixed meta-analysis with spline meta-regression for nonlinear ecological trends",
+  author   =  c(
+                person(
+                  given = c("Perry"),
+                  family = "de Valpine",
+                  email = "pdevalpine@berkeley.edu"
+                  ),
+                person(
+                  given = c("Melissa", "M."),
+                  family = "Foley",
+                  email = "melissaf@sfei.org"
+                  ),
+                person(
+                  given = c("Marcus", "W."),
+                  family = "Beck",
+                  email = "mbeck@tbep.org"
+                  ),
+                person(
+                  given = c("David", "B."),
+                  family = "Senn",
+                  email = "davids@sfei.org"
+                  )
+                ),
+  journal  = "{E}cology",
+  year     = "2026",
+  volume   = "107",
+  number   = "11",
+  pages    = "e70543",
+  doi      = "10.1002/ecy.70543",
+  header   = "To cite splinemixmeta in publications use:"
+)
