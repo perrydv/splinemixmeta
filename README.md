@@ -33,6 +33,18 @@ remotes::install_github("perrydv/splinemixmeta")
 library(splinemixmeta)
 ```
 
+## Citation
+
+Please cite the package as follows:
+
+de Valpine P, Foley MM, Beck MW, Senn DB (2026). "Additive mixed meta-analysis with spline meta-regression for nonlinear ecological trends." *Ecology*, 107(11), e70543. [doi:10.1002/ecy.70543](https://doi.org/10.1002/ecy.70543)
+
+The citation is also available from R:
+
+```r
+citation("splinemixmeta")
+```
+
 ## Issues and help 
 
 Please report any issues (bugs or errors) on the [issues link](https://github.com/perrydv/splinemixmeta/issues) for the repository.

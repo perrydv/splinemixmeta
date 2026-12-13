@@ -1,6 +1,6 @@
 Package: splinemixmeta
 Title: Additive Mixed Meta-Analysis with Spline Meta-Regression
-Version: 1.0.1
+Version: 1.0.2
 Authors@R: c(
     person(given = "Perry",
       family = "de Valpine",
@@ -20,7 +20,8 @@ Description: Fit additive mixed meta-analysis (AMMA) models, extending
   to allow for spline-based meta-regression. Functions combine features of 
   'mgcv' <https://cran.r-project.org/package=mgcv> for building spline 
   components and 'mixmeta' for estimating general mixed-effects meta-analysis 
-  models.
+  models. Methods are described in de Valpine et al. (2026) 
+  <doi:10.1002/ecy.70543>.
 License: GPL (>= 3)
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)

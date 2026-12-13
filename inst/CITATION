@@ -23,7 +23,7 @@ bibentry(
                   email = "davids@sfei.org"
                   )
                 ),
-  journal  = "{E}cology",
+  journal  = "Ecology",
   year     = "2026",
   volume   = "107",
   number   = "11",
