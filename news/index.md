@@ -1,5 +1,9 @@
 # Changelog
 
+## splinemixmeta 1.0.2
+
+- Minor version bump for CITATION file.
+
 ## splinemixmeta 1.0.1
 
 CRAN release: 2026-04-08

@@ -21,7 +21,7 @@ trends.” *Ecology*, **107**(11), e70543.
     @Article{,
       title = {Additive mixed meta-analysis with spline meta-regression for nonlinear ecological trends},
       author = {Perry {de Valpine} and Melissa M. Foley and Marcus W. Beck and David B. Senn},
-      journal = {{E}cology},
+      journal = {Ecology},
       year = {2026},
       volume = {107},
       number = {11},
